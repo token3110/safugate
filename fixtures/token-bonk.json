@@ -1,0 +1,20 @@
+{
+ "data": {
+  "id": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+  "type": "token",
+  "attributes": {
+   "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+   "name": "Bonk",
+   "symbol": "BONK",
+   "decimals": 5,
+   "coingecko_coin_id": "bonk",
+   "price_usd": "2e-05",
+   "fdv_usd": "1700000000",
+   "total_reserve_in_usd": "18000000",
+   "volume_usd": {
+    "h24": "9000000"
+   },
+   "market_cap_usd": "1600000000"
+  }
+ }
+}

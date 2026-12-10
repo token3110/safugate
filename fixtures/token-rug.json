@@ -1,0 +1,20 @@
+{
+ "data": {
+  "id": "solana_Ruggy11111111111111111111111111111111111111",
+  "type": "token",
+  "attributes": {
+   "address": "Ruggy11111111111111111111111111111111111111",
+   "name": "MoonCat",
+   "symbol": "MCAT",
+   "decimals": 6,
+   "coingecko_coin_id": null,
+   "price_usd": "0.00042",
+   "fdv_usd": "48000000",
+   "total_reserve_in_usd": "4200",
+   "volume_usd": {
+    "h24": "61000"
+   },
+   "market_cap_usd": null
+  }
+ }
+}

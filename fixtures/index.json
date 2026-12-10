@@ -1,0 +1,18 @@
+{
+ "/onchain/networks/solana/tokens/{mint}": {
+  "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": "token-bonk.json",
+  "Ruggy11111111111111111111111111111111111111": "token-rug.json",
+  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": "token-usdc.json"
+ },
+ "/onchain/networks/solana/tokens/{mint}/pools": {
+  "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": "pools-bonk.json",
+  "Ruggy11111111111111111111111111111111111111": "pools-rug.json",
+  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": "pools-usdc.json"
+ },
+ "/onchain/networks/solana/tokens/{mint}/info": {
+  "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": "info-bonk.json",
+  "Ruggy11111111111111111111111111111111111111": "info-rug.json",
+  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": "info-usdc.json"
+ },
+ "/onchain/simple/networks/solana/token_price/{mints}": "prices.json"
+}

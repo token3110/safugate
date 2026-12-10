@@ -1,0 +1,18 @@
+{
+  "bin": {
+    "safugate": "src/cli.js"
+  },
+  "description": "SafuGate \u2014 an autonomous Solana token safety agent powered by CoinGecko onchain data. Give it a mint, a wallet, or a watchlist; it runs a safety-gate checklist and returns a grounded PASS / CAUTION / FAIL verdict with sourced evidence.",
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "name": "safugate",
+  "scripts": {
+    "demo": "node src/cli.js demo",
+    "start": "node src/cli.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "type": "module",
+  "version": "0.1.0"
+}

@@ -1,0 +1,102 @@
+{
+ "data": [
+  {
+   "id": "solana_BonkPoo111111111111111111111111111111111111",
+   "type": "pool",
+   "attributes": {
+    "address": "BonkPoo111111111111111111111111111111111111",
+    "name": "BONK / SOL",
+    "reserve_in_usd": "6500000",
+    "pool_created_at": "2023-12-14T09:00:00Z",
+    "volume_usd": {
+     "h1": "310000",
+     "h6": "1733333.3333333333",
+     "h24": "5200000"
+    },
+    "price_change_percentage": {
+     "h1": "0.8",
+     "h6": "2.1",
+     "h24": "4.2"
+    },
+    "transactions": {
+     "h24": {
+      "buys": 18400,
+      "sells": 16900,
+      "buyers": 2310,
+      "sellers": 1890,
+      "unique_traders": 4200
+     }
+    }
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "raydium",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_BonkPoo222222222222222222222222222222222222",
+   "type": "pool",
+   "attributes": {
+    "address": "BonkPoo222222222222222222222222222222222222",
+    "name": "BONK / USDC",
+    "reserve_in_usd": "2100000",
+    "pool_created_at": "2024-03-02T09:00:00Z",
+    "volume_usd": {
+     "h1": "90000",
+     "h6": "500000.0",
+     "h24": "1500000"
+    },
+    "price_change_percentage": {
+     "h1": "0.6",
+     "h6": "1.95",
+     "h24": "3.9"
+    },
+    "transactions": {
+     "h24": {
+      "buys": 5200,
+      "sells": 4900,
+      "buyers": 770,
+      "sellers": 630,
+      "unique_traders": 1400
+     }
+    }
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "orca",
+      "type": "dex"
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "data": {
+  "id": "solana_Ruggy11111111111111111111111111111111111111",
+  "type": "token",
+  "attributes": {
+   "gt_score": 12,
+   "is_honeypot": true
+  }
+ }
+}

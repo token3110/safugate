@@ -1,0 +1,87 @@
+{
+ "jsonrpc": "2.0",
+ "id": 1,
+ "result": {
+  "context": {
+   "slot": 390000000
+  },
+  "value": [
+   {
+    "pubkey": "AcctDezXAZ8z",
+    "account": {
+     "data": {
+      "parsed": {
+       "info": {
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "owner": "DemoWa11et1111111111111111111111111111111111",
+        "tokenAmount": {
+         "uiAmount": 50000000,
+         "decimals": 5,
+         "amount": "5000000000000"
+        }
+       }
+      },
+      "type": "account"
+     }
+    }
+   },
+   {
+    "pubkey": "AcctEPjFWdd5",
+    "account": {
+     "data": {
+      "parsed": {
+       "info": {
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "owner": "DemoWa11et1111111111111111111111111111111111",
+        "tokenAmount": {
+         "uiAmount": 250,
+         "decimals": 6,
+         "amount": "250000000"
+        }
+       }
+      },
+      "type": "account"
+     }
+    }
+   },
+   {
+    "pubkey": "AcctRuggy111",
+    "account": {
+     "data": {
+      "parsed": {
+       "info": {
+        "mint": "Ruggy11111111111111111111111111111111111111",
+        "owner": "DemoWa11et1111111111111111111111111111111111",
+        "tokenAmount": {
+         "uiAmount": 2000000,
+         "decimals": 6,
+         "amount": "2000000000000"
+        }
+       }
+      },
+      "type": "account"
+     }
+    }
+   },
+   {
+    "pubkey": "AcctDusty111",
+    "account": {
+     "data": {
+      "parsed": {
+       "info": {
+        "mint": "Dusty11111111111111111111111111111111111111",
+        "owner": "DemoWa11et1111111111111111111111111111111111",
+        "tokenAmount": {
+         "uiAmount": 10,
+         "decimals": 6,
+         "amount": "10000000"
+        }
+       }
+      },
+      "type": "account"
+     }
+    }
+   }
+  ]
+ }
+}

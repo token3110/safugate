@@ -1,0 +1,20 @@
+{
+ "data": {
+  "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "type": "token",
+  "attributes": {
+   "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "name": "USD Coin",
+   "symbol": "USDC",
+   "decimals": 6,
+   "coingecko_coin_id": "usd-coin",
+   "price_usd": "0.9985",
+   "fdv_usd": "8260000000",
+   "total_reserve_in_usd": "294000000",
+   "volume_usd": {
+    "h24": "410000000"
+   },
+   "market_cap_usd": "69700000000"
+  }
+ }
+}
