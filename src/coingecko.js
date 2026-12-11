@@ -29,7 +29,7 @@ export class ApiError extends Error {
 export class MissingKeyError extends Error {
   constructor() {
     super(
-      "COINGECKO_API_KEY is not set. Copy env.example to .env and add your " +
+      "COINGECKO_API_KEY is not set. Copy .env.example to .env and add your " +
         "CoinGecko API key, or run `npm run demo` to see SafuGate work on " +
         "bundled fixture data with no key."
     );

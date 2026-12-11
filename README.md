@@ -21,7 +21,7 @@ git clone <this-repo> && cd safugate
 npm run demo
 
 # Live data: add your CoinGecko API key (never commit it)
-cp env.example .env   # then edit .env and set COINGECKO_API_KEY
+cp .env.example .env   # then edit .env and set COINGECKO_API_KEY
 node src/cli.js check <solana-mint-address>
 ```
 
@@ -64,6 +64,41 @@ SafuGate verdict: FAIL — MoonCat (MCAT)
 
 Data by CoinGecko API
 ```
+
+## Screenshots
+
+Terminal output from `npm run demo` (bundled fixture data, labeled as such in each frame; live mode shows real CoinGecko data in the same layout):
+
+![safugate check — healthy token passes all nine gates](docs/screenshots/01-check-pass.png)
+
+![safugate check — rug pattern fails on liquidity, wash volume, sell pressure](docs/screenshots/02-check-fail.png)
+
+![safugate wallet — portfolio risk audit](docs/screenshots/03-wallet-audit.png)
+
+![safugate watch — liquidity drain, price crash and volume collapse alerts](docs/screenshots/04-watch-alerts.png)
+
+A captioned demo video (under 3 minutes) is at [`docs/safugate-demo.mp4`](docs/safugate-demo.mp4).
+
+## How Coingecko API is used
+
+CoinGecko onchain data is the core of every verdict — SafuGate has no other market-data source:
+
+- `GET /onchain/networks/solana/tokens/{mint}` — price, 24h volume, FDV/market cap, reserve totals.
+- `GET /onchain/networks/solana/tokens/{mint}/pools` — DEX pools: reserve depth, pool age, 24h buys/sells and unique traders on the deepest pool.
+- `GET /onchain/networks/solana/tokens/{mint}/info` — GT score and honeypot flag when the plan exposes them (feature-detected; reported as `SKIP`, never a silent pass, when absent).
+- `GET /onchain/simple/networks/solana/token_price/{mints}` — batch pricing for every holding in a wallet audit.
+
+Those responses feed nine explicit gates (liquidity depth, volume vs liquidity, pool age, sell pressure, trader breadth, momentum, FDV vs reserve, honeypot flag, GT score) and a deterministic `PASS / CAUTION / FAIL` verdict. Every run prints a fetch trace (`[trace] GET ... -> 200`) before the verdict, so each number is traceable to the API response it came from. Watch mode re-polls the token/pool endpoints and alerts on liquidity drain (>20%), price crash (>25%), and volume collapse (>80%). All output carries the attribution: **Data by CoinGecko API**.
+
+## How Solana is used
+
+SafuGate operates entirely on Solana mainnet assets:
+
+- Token checks take a Solana mint address and evaluate its Solana DEX pools (network id `solana` in the CoinGecko onchain API).
+- Wallet audits read the chain directly via Solana JSON-RPC: `getBalance` for the SOL balance and `getTokenAccountsByOwner` for both SPL Token and Token-2022 holdings, then price and gate each position with CoinGecko data.
+- Watch mode monitors Solana mints for rug signals as pool reserves, price, and volume move on-chain.
+
+No custody, no signing, no transactions: SafuGate is a read-only safety agent that other Solana traders and agents can call before they touch a token.
 
 ## The gates
 

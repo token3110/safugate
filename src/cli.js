@@ -58,7 +58,7 @@ Usage:
   safugate demo                     full pipeline on bundled fixtures, no key needed
 
 Flags: --fixtures  --json  --interval <sec>  --rounds <n>  --max-audit <n>
-Setup: cp env.example .env and add your CoinGecko API key.
+Setup: cp .env.example .env and add your CoinGecko API key.
 
 ${ATTRIBUTION}`);
 }
